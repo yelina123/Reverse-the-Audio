@@ -2,6 +2,9 @@
 //!
 //! 基于 ffmpeg `areverse` 滤镜的桌面小工具（Rust / egui 版）。
 
+// Windows 下作为 GUI 程序运行，避免双击时弹出黑色命令行窗口。
+#![windows_subsystem = "windows"]
+
 mod app;
 mod ffmpeg;
 mod processor;
