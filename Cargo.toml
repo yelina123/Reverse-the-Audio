@@ -3,7 +3,8 @@ name = "reverse-audio"
 version = "0.2.0"
 edition = "2024"
 description = "音频进来，倒着出去 —— 基于 ffmpeg areverse 的桌面小工具（Rust 版）"
-license = "MIT"
+
+license-file = "LICENSE"
 
 [dependencies]
 eframe = "0.38.1"
