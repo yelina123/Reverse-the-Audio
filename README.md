@@ -1,5 +1,7 @@
 # 倒放一下（Rust 版）
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > 音频进来，倒着出去。
 
 一个把音频**倒放**的桌面小工具：把文件拖进窗口，一两秒后在同目录生成「原文件名_倒放」文件。基于 [ffmpeg](https://ffmpeg.org/) 的 `areverse` 滤镜，用 Rust + [egui](https://github.com/emilk/egui) 编写。
